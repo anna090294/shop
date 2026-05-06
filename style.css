@@ -1,0 +1,259 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+:root{
+  --accent:#185FA5;
+}
+
+body{
+  font-family:system-ui,-apple-system,Segoe UI,Roboto;
+  background:#f5f7fb;
+  color:#1f2937;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+
+  background: linear-gradient(45deg, #62b3fa, #76d3c3, #799ce9);
+  background-size: 200% 200%;
+  background-attachment: fixed;
+  animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.site-wrap{
+  max-width:1000px;
+  margin:0 auto;
+  padding:1rem;
+}
+
+/* NAV */
+
+nav{
+  background:white;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:0.75rem 1.25rem;
+  display:flex;
+  gap:6px;
+  flex-wrap:wrap;
+  margin-bottom:1.25rem;
+  align-items:center;
+}
+
+.nav-logo{
+  font-size:15px;
+  font-weight:600;
+  margin-right:auto;
+}
+
+.nav-btn{
+  background:transparent;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  padding:6px 12px;
+  font-size:13px;
+  cursor:pointer;
+}
+
+.nav-btn.active,
+.nav-btn:hover{
+  background:#e8f1fb;
+  color:var(--accent);
+}
+
+/* PAGE */
+
+.page{display:block}
+
+/* HERO */
+
+.hero{
+  background:linear-gradient(135deg,#185FA5,#0F6E56);
+  color:white;
+  border-radius:16px;
+  padding:2rem;
+  text-align:center;
+  margin-bottom:1.25rem;
+}
+
+.hero h1{
+  font-size:28px;
+  margin-bottom:0.5rem;
+}
+
+.hero p{
+  font-size:14px;
+  margin-bottom:1rem;
+}
+
+/* GRID */
+
+.cards-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:12px;
+  margin-bottom:1.25rem;
+}
+
+.card{
+  background:white;
+  border:1px solid #e5e7eb;
+  border-radius:14px;
+  padding:1rem;
+}
+
+.card-icon{
+  font-size:20px;
+  margin-bottom:0.5rem;
+}
+
+
+.card p{
+  font-size:13px;
+  color:#6b7280;
+}
+
+/* COLORS */
+
+.card-blue .card-icon{color:#185FA5}
+.card-green .card-icon{color:#3B6D11}
+.card-red .card-icon{color:#A32D2D}
+.card-amber .card-icon{color:#854F0B}
+.card-purple .card-icon{color:#3C3489}
+
+/* TEXT */
+
+.section-title{
+  font-size:22px;
+  font-weight:600;
+  margin:1rem 0;
+}
+
+/* FOOTER */
+
+.footer{
+  text-align:center;
+  padding:1rem;
+  font-size:12px;
+  color:#6b7280;
+}
+
+/* друга сторінка */
+
+.threats-intro{
+  margin-bottom:1rem;
+}
+
+.page .card{
+  margin-bottom:12px;
+}
+
+
+
+.page .card p{
+  font-size:13px;
+  color:#4b5563;
+  line-height:1.6;
+  margin-bottom:6px;
+}
+.card p{
+  margin-bottom:6px;
+  line-height:1.5;
+}
+
+
+.threat-block-title{
+  font-size:15px;
+  font-weight:600;
+  margin-bottom:10px;
+}
+
+.threat-section{
+  background:#f8fafc;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:10px;
+  margin-bottom:8px;
+}
+
+.threat-section h4{
+  font-size:16px;
+  margin-bottom:6px;
+  color:#185FA5;
+}
+.card h3{
+  font-size:22px;
+  margin-bottom:6px;
+  
+}
+
+.card p{
+  font-size:14px;
+  color:#4b5563;
+  line-height:1.5;
+}
+.threat-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.threat-layout{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:12px;
+  align-items:start;
+}
+
+.threat-side{
+  background:#f8fafc;
+  border:1px solid #e5e7eb;
+  border-radius:12px;
+  padding:10px;
+  min-height:100%;
+}
+
+.threat-side img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:8px;
+}
+
+.threat-side p{
+  font-size:12px;
+  color:#6b7280;
+  line-height:1.4;
+}
+
+.threat-title{
+  font-size:15px;
+  font-weight:700;
+  margin:10px 0 12px;
+  color:#111827;
+}
+
+.threat-title span{
+  color:#185FA5;
+}
+.threat-section.green{
+  background: rgba(222, 243, 222, 0.63);
+}
+.threat-section.red{
+  background: rgba(243, 222, 236, 0.63);
+}

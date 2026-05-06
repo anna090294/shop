@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<div class="site-wrap">
+
+<nav>
+  <span class="nav-logo">
+  <img src="https://yt3.googleusercontent.com/OtSfuTECxn1BmX3f7UsvNKUlBpl0SbbD7a-J2JEnYMeLM5UyYf6sMrgNGXngyBscT22TOxqn=s900-c-k-c0x00ffffff-no-rj" 
+       alt="КіберЩит"
+       style="width:40px;height:40px;border-radius:6px;vertical-align:middle;margin-right:8px;">
+  КіберЩит
+</span>
+  <button class="nav-btn active" onclick="location.href='index.html'">Головна</button>
+  <button class="nav-btn" onclick="location.href='zag.html'">Загрози</button>
+  <button class="nav-btn" onclick="showPage('protect')">Захист</button>
+  <button class="nav-btn" onclick="showPage('ai')">ШІ та безпека</button>
+</nav>
+
+<!-- PAGE: HOME -->
+<div class="page" id="page-home">
+  <div class="hero">
+    <div class="badge">Кібербезпека 2026</div>
+    <h1>Захисти себе в цифровому світі</h1>
+    <p>Щодня мільйони людей стають жертвами онлайн-шахраїв, злому акаунтів і фішингу. Дізнайся, як захистити себе — це простіше, ніж здається.</p>
+    <button class="nav-btn active" onclick="showPage('threats')" style="padding:8px 20px;font-size:14px">Дізнатись більше &#8594;</button>
+  </div>
+
+<p class="section-title">Де ми ризикуємо щодня?</p>
+<div class="cards-grid">
+  
+  <div class="card card-red">
+    <div class="card-icon">📱</div>
+    <h3>Мобільний зв’язок</h3>
+    <p>SMS-повідомлення, дзвінки від "банку", підроблені служби підтримки, SIM-swap атаки</p>
+  </div>
+
+  <div class="card card-blue">
+    <div class="card-icon">🌐</div>
+    <h3>Інтернет</h3>
+    <p>Фішингові сайти, небезпечні завантаження, піратське ПЗ, підроблені сервіси</p>
+  </div>
+
+  <div class="card card-purple">
+    <div class="card-icon">💬</div>
+    <h3>Месенджери</h3>
+    <p>Фейкові акаунти, шахрайські повідомлення, шкідливі файли, "друзі", які просять гроші</p>
+  </div>
+
+  <div class="card card-green">
+    <div class="card-icon">📲</div>
+    <h3>Соціальні мережі</h3>
+    <p>Фішинг через Direct, злам сторінок, витік фото та особистих даних</p>
+  </div>
+
+</div>  
+
+<p class="section-title">Перші кібер-шахрайства і поява кібербезпеки</p>
+
+<div style="background:white;border:1px solid #e5e7eb;border-radius:14px;padding:1.5rem;margin-bottom:1.25rem">
+
+  <p style="font-size:14px;line-height:1.8;color:#374151;margin-bottom:10px">
+    Перші випадки цифрового шахрайства з’явились ще у <strong>1970–1980-х роках</strong>, коли комп’ютери почали масово використовуватись у банках і державних установах. Одним із перших відомих кіберзлочинів став злам телефонних систем (так званий <em>phreaking</em>), коли зловмисники безкоштовно здійснювали дзвінки через вразливості мережі.
+  </p>
+
+  <p style="font-size:14px;line-height:1.8;color:#374151;margin-bottom:10px">
+    У 1986 році в США було зафіксовано один із перших масштабних комп’ютерних інцидентів — вірус <strong>Morris Worm</strong>, який заразив тисячі комп’ютерів в інтернеті та показав, що цифрові системи можуть бути масово вразливими.
+  </p>
+
+  <p style="font-size:14px;line-height:1.8;color:#374151;margin-bottom:10px">
+    Саме після таких випадків почало формуватись поняття <strong>кібербезпеки</strong> — як системи захисту комп’ютерів, мереж і даних від атак. Спочатку це були прості антивіруси та паролі, але з розвитком інтернету кібербезпека стала окремою галуззю науки і технологій.
+  </p>
+
+  <div style="background:#e8f1fb;border-left:4px solid #185FA5;padding:1rem;border-radius:10px">
+    <strong>Висновок:</strong> кібербезпека з’явилась не як теорія, а як відповідь на реальні атаки. Чим більше технологій — тим більше потреба в захисті.
+  </div>
+
+</div>
+
+  <div class="cards-grid">
+    <div class="card card-red"><div class="card-icon">&#9888;</div><h3>2.3 млрд</h3><p>Облікових записів зламано у 2025 році по всьому світу</p></div>
+    <div class="card card-amber"><div class="card-icon">&#128200;</div><h3>+18%</h3><p>Зростання фішингових атак порівняно з минулим роком</p></div>
+    <div class="card card-green"><div class="card-icon">&#128274;</div><h3>90%</h3><p>Атак можна запобігти базовими правилами безпеки</p></div>
+  </div>
+</div>
+<div class="footer">
+  <div>КіберЩит 2026 — Знання захищають</div>
+  <div>
+    <a href="https://kompschool.com/" target="_blank" style="color:#185FA5;text-decoration:none;font-weight:500">
+      Школа Компьютерної майстерності
+    </a>
+  </div>
+</div>
+
+</script>
+</body>
+</html>
